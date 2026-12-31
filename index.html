@@ -3,8 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Khaled Alzeer — AI & Data Science Student at ZUJ. Portfolio showcasing Machine Learning, NLP, Computer Vision, and Generative AI projects." />
-  <title>Khaled Alzeer — Portfolio</title>
+  <title>Khaled Alzeer — AI &amp; Data Science Student | LLM Engineering, AI Agents, RAG &amp; Machine Learning</title>
+  <meta name="description" content="Khaled Alzeer is a final-year AI and Data Science student in Amman building local LLM applications, tool-calling agents, RAG systems and machine learning models." />
+  <meta name="keywords" content="Khaled Alzeer, AI engineering, LLM engineering, AI agents, RAG, machine learning, deep learning, computer vision, NLP, Jordan" />
+  <link rel="canonical" href="https://khaledalzeer.github.io/portfolio/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Khaled Alzeer — AI &amp; Data Science Student | LLM Engineering, AI Agents, RAG &amp; Machine Learning" />
+  <meta property="og:description" content="Khaled Alzeer is a final-year AI and Data Science student in Amman building local LLM applications, tool-calling agents, RAG systems and machine learning models." />
+  <meta property="og:url" content="https://khaledalzeer.github.io/portfolio/" />
+  <meta property="og:image" content="https://khaledalzeer.github.io/portfolio/assets/img/profile.png" />
+  <meta property="og:image:alt" content="Khaled Alzeer" />
 
   <!-- ─────────────────────────────────────────
        FAVICON — KA initials as inline SVG
@@ -34,6 +42,8 @@
        • Inter           → body text
        • Cinzel          → headings, section titles
   ───────────────────────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;600;700&family=Cinzel:wght@400;700;900&display=swap"
     rel="stylesheet"
@@ -76,7 +86,7 @@
   <div class="drawer-overlay" id="drawerOverlay"></div>
 
   <!-- Sidebar panel -->
-  <aside class="drawer" id="drawer">
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Navigation menu" inert>
 
     <!-- Drawer header: brand name + close ✕ button -->
     <div class="drawer-header">
@@ -88,7 +98,7 @@
     </div>
 
     <!-- Drawer navigation links — vertical list -->
-    <nav class="drawer-nav">
+    <nav class="drawer-nav" aria-label="Mobile navigation">
       <a href="#about"        class="drawer-link">About</a>
       <a href="#skills"       class="drawer-link">Skills</a>
       <a href="#projects"     class="drawer-link">Projects</a>
@@ -97,7 +107,7 @@
     </nav>
 
     <!-- Full-width CTA button at bottom of links -->
-    <a href="#contact" class="btn-main drawer-cta">Hire Me →</a>
+    <a href="#contact" class="btn-main drawer-cta">Contact Me →</a>
 
     <!-- Social icon buttons row at the very bottom -->
     <div class="drawer-socials">
@@ -105,8 +115,8 @@
       <!-- GitHub -->
       <a href="https://github.com/khaledAlzeer"
          target="_blank" rel="noopener noreferrer"
-         class="icon-btn" title="GitHub">
-        <svg viewBox="0 0 24 24" fill="currentColor">
+         class="icon-btn" title="GitHub" aria-label="GitHub">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
           <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
         </svg>
       </a>
@@ -114,8 +124,8 @@
       <!-- LinkedIn -->
       <a href="https://linkedin.com/in/khaled-alzeer-60787b322"
          target="_blank" rel="noopener noreferrer"
-         class="icon-btn" title="LinkedIn">
-        <svg viewBox="0 0 24 24" fill="currentColor">
+         class="icon-btn" title="LinkedIn" aria-label="LinkedIn">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
           <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
         </svg>
       </a>
@@ -123,15 +133,15 @@
       <!-- Codeforces -->
       <a href="https://codeforces.com/profile/Khaled_Alzeer05"
          target="_blank" rel="noopener noreferrer"
-         class="icon-btn" title="Codeforces">
-        <svg viewBox="0 0 24 24" fill="currentColor">
+         class="icon-btn" title="Codeforces" aria-label="Codeforces">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
           <path d="M4.5 7.5A1.5 1.5 0 013 6V3a1.5 1.5 0 011.5-1.5h3A1.5 1.5 0 019 3v3A1.5 1.5 0 017.5 7.5h-3zm6 9A1.5 1.5 0 019 15V3a1.5 1.5 0 011.5-1.5h3A1.5 1.5 0 0115 3v12a1.5 1.5 0 01-1.5 1.5h-3zm6 3A1.5 1.5 0 0115 18V9a1.5 1.5 0 011.5-1.5h3A1.5 1.5 0 0121 9v9a1.5 1.5 0 01-1.5 1.5h-3z"/>
         </svg>
       </a>
 
       <!-- Email -->
-      <a href="mailto:kalzyr61@gmail.com" class="icon-btn" title="Email">
-        <svg viewBox="0 0 24 24" fill="currentColor">
+      <a href="mailto:kalzyr61@gmail.com" class="icon-btn" title="Email" aria-label="Email">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
           <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
         </svg>
       </a>
@@ -143,10 +153,10 @@
   <!-- ═══════════════════════════════════════════
        NAVIGATION BAR
        Fixed floating pill at top center.
-       Desktop: Avatar+Name | Links | Hire Me CTA
+       Desktop: Avatar+Name | Links | Contact Me CTA
        Mobile:  Avatar+Name | Hamburger button
   ═══════════════════════════════════════════ -->
-  <nav class="navbar" id="navbar">
+  <nav class="navbar" id="navbar" aria-label="Main navigation">
     <div class="nav-inner">
 
       <!-- Left: Avatar + Name + Subtitle -->
@@ -155,7 +165,7 @@
           <!-- 📸 Replace src with your actual photo path -->
           <img
             src="assets/img/profile.png"
-            alt="Khaled Alzeer"
+            alt=""
             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
           />
           <!-- Fallback: shown by JS if image fails to load -->
@@ -179,11 +189,11 @@
       <!-- Right: Desktop CTA + Mobile Hamburger -->
       <div class="nav-right">
         <!-- Desktop only — hidden on mobile via CSS -->
-        <a href="#contact" class="btn-nav nav-cta-desktop">Hire Me →</a>
+        <a href="#contact" class="btn-nav nav-cta-desktop">Contact Me →</a>
 
         <!-- Mobile only — hidden on desktop via CSS -->
         <!-- JS toggles .open class → lines animate to ✕ -->
-        <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-controls="drawer" aria-expanded="false">
           <span></span> <!-- Line 1 — rotates to / -->
           <span></span> <!-- Line 2 — fades out -->
           <span></span> <!-- Line 3 — rotates to \ -->
@@ -200,6 +210,7 @@
        Layout: two columns — text left, terminal right.
        Contains: typewriter role, CTA buttons, socials.
   ═══════════════════════════════════════════ -->
+  <main>
   <section class="hero" id="hero">
 
     <!-- Subtle grid pattern overlay (pointer-events: none) -->
@@ -216,30 +227,24 @@
         <!-- Main name heading — animated gradient -->
         <h1 class="hero-name reveal reveal-d1">Khaled Alzeer</h1>
 
-        <!-- Typewriter role line: "> Python Developer|" -->
         <!-- roleText span is updated by typeWriter() in script.js -->
-        <div class="hero-role reveal reveal-d2">
+        <div class="hero-role reveal reveal-d2" aria-hidden="true">
           <span class="role-prefix">&gt; </span>
-          <span class="role-text" id="roleText"></span>
+          <span class="role-text" id="roleText">AI Engineering</span>
           <span class="cursor-blink">|</span>
         </div>
 
         <!-- Short bio description -->
         <p class="hero-desc reveal reveal-d2">
-          3rd-year AI &amp; Data Science student at ZUJ, focused on Machine
-          Learning, NLP, Computer Vision, and Generative AI — building
-          intelligent systems that bridge software engineering and AI to
-          solve real-world problems.
+          I’m a fourth-year AI and Data Science student at Al-Zaytoonah University of Jordan.
+          I build applications that run language models locally, call tools and retrieve evidence
+          for answers. I also train machine learning models for classification and computer vision.
         </p>
 
-      <!-- CTA Buttons: View Projects + Download CV -->
-      <div class="hero-btns reveal reveal-d3">
-        <a href="#projects" class="btn-main">View Projects →</a>
-      
-        <a href="assets/Khaled_Alzeer_CV.pdf" class="btn-ghost" download>
-          Download CV
-        </a>
-      </div>
+        <div class="hero-btns reveal reveal-d3">
+          <a href="#projects" class="btn-main">View Projects →</a>
+          <a href="assets/Khaled_Alzeer_CV.pdf" class="btn-ghost" download>Download CV</a>
+        </div>
 
         <!-- Social icon buttons row -->
         <div class="hero-socials reveal reveal-d3">
@@ -247,8 +252,8 @@
           <!-- GitHub -->
           <a href="https://github.com/khaledAlzeer"
              target="_blank" rel="noopener noreferrer"
-             class="icon-btn" title="GitHub">
-            <svg viewBox="0 0 24 24" fill="currentColor">
+             class="icon-btn" title="GitHub" aria-label="GitHub">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
               <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
             </svg>
           </a>
@@ -256,8 +261,8 @@
           <!-- LinkedIn -->
           <a href="https://linkedin.com/in/khaled-alzeer-60787b322"
              target="_blank" rel="noopener noreferrer"
-             class="icon-btn" title="LinkedIn">
-            <svg viewBox="0 0 24 24" fill="currentColor">
+             class="icon-btn" title="LinkedIn" aria-label="LinkedIn">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
               <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
             </svg>
           </a>
@@ -265,15 +270,15 @@
           <!-- Codeforces -->
           <a href="https://codeforces.com/profile/Khaled_Alzeer05"
              target="_blank" rel="noopener noreferrer"
-             class="icon-btn" title="Codeforces">
-            <svg viewBox="0 0 24 24" fill="currentColor">
+             class="icon-btn" title="Codeforces" aria-label="Codeforces">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
               <path d="M4.5 7.5A1.5 1.5 0 013 6V3a1.5 1.5 0 011.5-1.5h3A1.5 1.5 0 019 3v3A1.5 1.5 0 017.5 7.5h-3zm6 9A1.5 1.5 0 019 15V3a1.5 1.5 0 011.5-1.5h3A1.5 1.5 0 0115 3v12a1.5 1.5 0 01-1.5 1.5h-3zm6 3A1.5 1.5 0 0115 18V9a1.5 1.5 0 011.5-1.5h3A1.5 1.5 0 0121 9v9a1.5 1.5 0 01-1.5 1.5h-3z"/>
             </svg>
           </a>
 
           <!-- Email -->
-          <a href="mailto:kalzyr61@gmail.com" class="icon-btn" title="Email">
-            <svg viewBox="0 0 24 24" fill="currentColor">
+          <a href="mailto:kalzyr61@gmail.com" class="icon-btn" title="Email" aria-label="Email">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
               <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
             </svg>
           </a>
@@ -286,17 +291,16 @@
 
         <!-- Floating code snippet cards (hidden on mobile) -->
         <!-- cf1, cf2, cf3 have different positions and animation delays -->
-        <div class="code-float cf1">
-          <span class="t-kw">import</span> <span class="t-fn">sklearn</span>
+        <div class="code-float cf1" aria-hidden="true">
+          <span class="t-kw">import</span> <span class="t-fn">sqlite3</span>
         </div>
-        <div class="code-float cf2">
-          <span class="t-str">"accuracy"</span>: <span class="t-num">0.97</span>
+        <div class="code-float cf2" aria-hidden="true">
+          <span class="t-str">"tool_calls"</span>
         </div>
-        <div class="code-float cf3">
-          <span class="t-kw">def</span> <span class="t-fn">predict</span>()
+        <div class="code-float cf3" aria-hidden="true">
+          <span class="t-fn">get_ticket_price</span>(city)
         </div>
 
-        <!-- Terminal window -->
         <div class="terminal">
 
           <!-- macOS-style title bar with traffic light dots -->
@@ -308,28 +312,23 @@
           </div>
 
           <!-- Terminal code content with syntax highlighting -->
-          <div class="term-body">
-            <div class="term-line"><span class="t-comment"># Khaled Alzeer — AI Developer</span></div>
-            <div class="term-line"><span class="t-kw">import</span> <span class="t-fn">numpy</span> <span class="t-kw">as</span> np</div>
-            <div class="term-line"><span class="t-kw">import</span> <span class="t-fn">pandas</span> <span class="t-kw">as</span> pd</div>
-            <div class="term-line"><span class="t-kw">from</span> <span class="t-fn">sklearn</span> <span class="t-kw">import</span> <span class="t-cl">Pipeline</span></div>
-            <div class="term-line">&nbsp;</div>
-            <div class="term-line"><span class="t-kw">class</span> <span class="t-cl">Developer</span>:</div>
-            <div class="term-line">&nbsp;&nbsp;<span class="t-kw">def</span> <span class="t-fn">__init__</span>(self):</div>
-            <div class="term-line">&nbsp;&nbsp;&nbsp;&nbsp;self.name = <span class="t-str">"Khaled Alzeer"</span></div>
-            <div class="term-line">&nbsp;&nbsp;&nbsp;&nbsp;self.role = <span class="t-str">"AI Student"</span></div>
-            <div class="term-line">&nbsp;&nbsp;&nbsp;&nbsp;self.skills = [<span class="t-str">"Python"</span>, <span class="t-str">"ML"</span>, <span class="t-str">"NLP"</span>]</div>
-            <div class="term-line">&nbsp;&nbsp;&nbsp;&nbsp;self.year = <span class="t-num">3</span></div>
-            <div class="term-line">&nbsp;</div>
-            <div class="term-line">&nbsp;&nbsp;<span class="t-kw">def</span> <span class="t-fn">build</span>(self, idea):</div>
-            <div class="term-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-kw">return</span> <span class="t-cl">Pipeline</span>([idea, <span class="t-str">"clean_code"</span>])</div>
-            <div class="term-line">&nbsp;</div>
-            <div class="term-line"><span class="t-comment"># Output: production-ready apps</span></div>
-            <div class="term-line">khaled = <span class="t-cl">Developer</span>()</div>
-            <!-- Blinking block cursor at end of last line -->
-            <div class="term-line"><span class="t-fn">print</span>(khaled.build(<span class="t-str">"dream"</span>))<span class="cursor-blink2">█</span></div>
-          </div>
+          <pre class="term-body"><code><span class="t-comment"># FlightAI · local Llama 3.2</span>
+<span class="t-kw">from</span> chatbot <span class="t-kw">import</span> <span class="t-fn">chat</span>
+<span class="t-kw">from</span> database <span class="t-kw">import</span> <span class="t-fn">initialize_database</span>
 
+<span class="t-fn">initialize_database</span>()
+history = []
+
+<span class="t-kw">for</span> city <span class="t-kw">in</span> (<span class="t-str">"Paris"</span>, <span class="t-str">"London"</span>):
+    question = <span class="t-str">f"Ticket price to {city}?"</span>
+    answer = <span class="t-fn">chat</span>(question, history)
+    <span class="t-fn">print</span>(answer)
+    history.append(<span class="t-fn">dict</span>(
+        role=<span class="t-str">"user"</span>, content=question
+    ))
+    history.append(<span class="t-fn">dict</span>(
+        role=<span class="t-str">"assistant"</span>, content=answer
+    ))<span class="cursor-blink2" aria-hidden="true">█</span></code></pre>
         </div><!-- /terminal -->
       </div><!-- /hero-terminal-wrap -->
 
@@ -343,51 +342,33 @@
        Direction always LTR regardless of page dir.
        Edges fade via CSS mask-image gradient.
   ═══════════════════════════════════════════ -->
-  <div class="marquee-wrap">
+  <div class="marquee-wrap" aria-hidden="true">
     <div class="marquee-track">
       <div class="marquee-inner">
-        <!-- First copy -->
         <span>Python</span><span class="sep">◆</span>
-        <span>Machine Learning</span><span class="sep">◆</span>
-        <span>Data Analysis</span><span class="sep">◆</span>
-        <span>Power BI</span><span class="sep">◆</span>
+        <span>Large Language Models</span><span class="sep">◆</span>
+        <span>AI Agents</span><span class="sep">◆</span>
+        <span>LangGraph</span><span class="sep">◆</span>
+        <span>LangChain</span><span class="sep">◆</span>
+        <span>Retrieval-Augmented Generation</span><span class="sep">◆</span>
+        <span>Tool Calling</span><span class="sep">◆</span>
+        <span>Transformers</span><span class="sep">◆</span>
+        <span>Ollama</span><span class="sep">◆</span>
+        <span>Llama 3.2</span><span class="sep">◆</span>
+        <span>OpenAI SDK</span><span class="sep">◆</span>
+        <span>ChromaDB</span><span class="sep">◆</span>
+        <span>Sentence Transformers</span><span class="sep">◆</span>
+        <span>Hugging Face</span><span class="sep">◆</span>
+        <span>PyTorch</span><span class="sep">◆</span>
+        <span>TensorFlow</span><span class="sep">◆</span>
+        <span>Keras</span><span class="sep">◆</span>
+        <span>Scikit-learn</span><span class="sep">◆</span>
+        <span>FastAPI</span><span class="sep">◆</span>
+        <span>Gradio</span><span class="sep">◆</span>
+        <span>Computer Vision</span><span class="sep">◆</span>
+        <span>Natural Language Processing</span><span class="sep">◆</span>
         <span>React</span><span class="sep">◆</span>
-        <span>Node.js</span><span class="sep">◆</span>
-        <span>Flask</span><span class="sep">◆</span>
-        <span>Django</span><span class="sep">◆</span>
-        <span>SQL</span><span class="sep">◆</span>
-        <span>Scikit-Learn</span><span class="sep">◆</span>
-        <span>Pandas</span><span class="sep">◆</span>
-        <span>NumPy</span><span class="sep">◆</span>
-        <span>Web Scraping</span><span class="sep">◆</span>
-        <span>REST APIs</span><span class="sep">◆</span>
-        <span>Git</span><span class="sep">◆</span>
-        <span>GitHub</span><span class="sep">◆</span>
-        <span>Data Visualization</span><span class="sep">◆</span>
-        <span>Deep Learning</span><span class="sep">◆</span>
-        <span>NLP</span><span class="sep">◆</span>
-        <span>PostgreSQL</span><span class="sep">◆</span>
-        <!-- Duplicate copy — required for seamless infinite scroll -->
-        <span>Python</span><span class="sep">◆</span>
-        <span>Machine Learning</span><span class="sep">◆</span>
-        <span>Data Analysis</span><span class="sep">◆</span>
-        <span>Power BI</span><span class="sep">◆</span>
-        <span>React</span><span class="sep">◆</span>
-        <span>Node.js</span><span class="sep">◆</span>
-        <span>Flask</span><span class="sep">◆</span>
-        <span>Django</span><span class="sep">◆</span>
-        <span>SQL</span><span class="sep">◆</span>
-        <span>Scikit-Learn</span><span class="sep">◆</span>
-        <span>Pandas</span><span class="sep">◆</span>
-        <span>NumPy</span><span class="sep">◆</span>
-        <span>Web Scraping</span><span class="sep">◆</span>
-        <span>REST APIs</span><span class="sep">◆</span>
-        <span>Git</span><span class="sep">◆</span>
-        <span>GitHub</span><span class="sep">◆</span>
-        <span>Data Visualization</span><span class="sep">◆</span>
-        <span>Deep Learning</span><span class="sep">◆</span>
-        <span>NLP</span><span class="sep">◆</span>
-        <span>PostgreSQL</span><span class="sep">◆</span>
+        <span>TypeScript</span><span class="sep">◆</span>
       </div>
     </div>
   </div><!-- /marquee-wrap -->
@@ -419,6 +400,7 @@
             <img
               class="about-avatar"
               src="assets/img/profile.png"
+              loading="lazy"
               alt="Khaled Alzeer"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
             />
@@ -432,26 +414,26 @@
           <!-- University and year badges -->
           <div class="about-badges">
             <div class="about-badge">🎓 Al-Zaytoonah University of Jordan</div>
-            <div class="about-badge">📚 3rd Year — AI &amp; Data Science</div>
+            <div class="about-badge">📚 Fourth Year · Final Year</div>
           </div>
 
           <!-- 2×2 stats grid -->
           <div class="stats-grid">
-            <div class="stat-item">
-              <div class="stat-num">60+</div>
-              <div class="stat-label">GitHub Repos</div>
+            <div class="stat-item" title="Public repositories on GitHub, including forks and exercises">
+              <div class="stat-num">81</div>
+              <div class="stat-label">Public GitHub Repositories</div>
             </div>
             <div class="stat-item">
-              <div class="stat-num">5+</div>
-              <div class="stat-label">Courses Completed</div>
+              <div class="stat-num">5</div>
+              <div class="stat-label">Certifications</div>
             </div>
-            <div class="stat-item">
-              <div class="stat-num">35+</div>
+            <div class="stat-item" title="Languages, libraries, frameworks, tools and platforms listed in Technical Skills">
+              <div class="stat-num">52</div>
               <div class="stat-label">Technologies</div>
             </div>
             <div class="stat-item">
-              <div class="stat-num">45+</div>
-              <div class="stat-label">Projects Built</div>
+              <div class="stat-num">6</div>
+              <div class="stat-label">Featured Projects</div>
             </div>
           </div>
 
@@ -460,39 +442,39 @@
         <!-- Right: Bio text + detail rows -->
         <div class="about-text reveal reveal-d1">
 
-          <h3 class="about-heading">Building. Learning. Solving.</h3>
-
+          <h3 class="about-heading">How I build AI applications</h3>
           <p class="about-bio">
-            3rd-year AI &amp; Data Science student at ZUJ with hands-on experience in Machine
-            Learning, Natural Language Processing, Computer Vision, and Generative AI. Skilled
-            in Python, data analysis, and visualization, with supporting full-stack skills for
-            building the applications that put models to work. Currently expanding deep
-            knowledge in LLMs and Transformers while bridging software engineering with AI/ML.
+            I’m in my fourth and final year of Artificial Intelligence and Data Science.
+            My machine learning and deep learning coursework spans NLP and computer vision.
+            I use those foundations to build conversational applications with local model
+            inference, tool calling and retrieval-augmented generation (RAG).
           </p>
-
-          <!-- Detail rows: Location / University / Major / Status -->
-          <div class="about-details">
+          <p class="about-bio">
+            On the RegisterGuard team, I reconciled course records and checked the evidence
+            behind bilingual advising responses. The React interface connects to a FastAPI
+            backend that checks eligibility. In Insurellm-RAG, I combined semantic search
+            with BM25, reranked results and validated citations so users can trace answers
+            to their sources.
+          </p>
+          <h3 class="about-heading" id="education">Education</h3>
+          <dl class="about-details">
             <div class="detail-row">
-              <span class="detail-label">Location</span>
-              <span class="detail-val">Jordan 🇯🇴</span>
+              <dt class="detail-label">University</dt>
+              <dd class="detail-val">Al-Zaytoonah University of Jordan</dd>
             </div>
             <div class="detail-row">
-              <span class="detail-label">University</span>
-              <span class="detail-val">Al-Zaytoonah University (ZUJ)</span>
+              <dt class="detail-label">Degree</dt>
+              <dd class="detail-val">Bachelor of Science in Artificial Intelligence &amp; Data Science</dd>
             </div>
             <div class="detail-row">
-              <span class="detail-label">Major</span>
-              <span class="detail-val">Artificial Intelligence &amp; Data Science</span>
+              <dt class="detail-label">Period</dt>
+              <dd class="detail-val">2023–Present · Expected graduation in 2027</dd>
             </div>
-            <!-- Status row with pulsing green dot -->
             <div class="detail-row">
-              <span class="detail-label">Status</span>
-              <span class="detail-val status-open">
-                <span class="status-dot"></span> Open to opportunities
-              </span>
+              <dt class="detail-label">Location</dt>
+              <dd class="detail-val">Amman, Jordan</dd>
             </div>
-          </div>
-
+          </dl>
         </div><!-- /about-text -->
 
       </div><!-- /about-grid -->
@@ -502,9 +484,7 @@
 
   <!-- ═══════════════════════════════════════════
        SKILLS SECTION
-       Three tabbed grids switched by JS.
-       Tabs: // languages | // frameworks | // tools
-       Active grid shown via .active class toggle.
+       Six skill categories with keyboard-accessible tabs.
   ═══════════════════════════════════════════ -->
   <section class="section skills-section alt-bg" id="skills">
     <div class="section-inner">
@@ -516,54 +496,115 @@
       </div>
 
       <!-- Tab buttons — JS handles switching active tab -->
-      <div class="skill-tabs reveal">
-        <button class="tab-btn active" data-tab="languages">// languages</button>
-        <button class="tab-btn"        data-tab="frameworks">// frameworks</button>
-        <button class="tab-btn"        data-tab="tools">// tools</button>
+      <div class="skill-tabs reveal" role="tablist" aria-label="Technical skills">
+        <button type="button" class="tab-btn active" id="skill-llm" role="tab" aria-controls="tab-llm" aria-selected="true" tabindex="0">LLM Engineering &amp; Generative AI</button>
+        <button type="button" class="tab-btn" id="skill-agents" role="tab" aria-controls="tab-agents" aria-selected="false" tabindex="-1">AI Agents &amp; RAG Systems</button>
+        <button type="button" class="tab-btn" id="skill-ml" role="tab" aria-controls="tab-ml" aria-selected="false" tabindex="-1">Machine Learning &amp; Deep Learning</button>
+        <button type="button" class="tab-btn" id="skill-vision" role="tab" aria-controls="tab-vision" aria-selected="false" tabindex="-1">NLP &amp; Computer Vision</button>
+        <button type="button" class="tab-btn" id="skill-data" role="tab" aria-controls="tab-data" aria-selected="false" tabindex="-1">Programming &amp; Data Science</button>
+        <button type="button" class="tab-btn" id="skill-engineering" role="tab" aria-controls="tab-engineering" aria-selected="false" tabindex="-1">Application Development &amp; Engineering</button>
       </div>
 
-      <!-- Tab 1: Languages — active by default -->
-      <div class="skill-grid active" id="tab-languages">
-        <div class="skill-chip sc-blue">🔵 Python</div>
-        <div class="skill-chip sc-blue">🔵 JavaScript</div>
-        <div class="skill-chip sc-blue">🔵 Java</div>
-        <div class="skill-chip sc-blue">🔵 HTML5</div>
-        <div class="skill-chip sc-blue">🔵 CSS3</div>
-        <div class="skill-chip sc-blue">🔵 SQL</div>
-        <div class="skill-chip sc-blue">🔵 R</div>
-        <div class="skill-chip sc-blue">🔵 PostgreSQL</div>
+      <div class="skill-grid active" id="tab-llm" role="tabpanel" aria-labelledby="skill-llm" tabindex="0">
+        <div class="skill-chip sc-blue">Large Language Models</div>
+        <div class="skill-chip sc-blue">Transformers</div>
+        <div class="skill-chip sc-blue">Prompt Engineering</div>
+        <div class="skill-chip sc-blue">Ollama</div>
+        <div class="skill-chip sc-blue">Llama 3.2</div>
+        <div class="skill-chip sc-blue">Hugging Face Transformers</div>
+        <div class="skill-chip sc-blue">OpenAI SDK</div>
+        <div class="skill-chip sc-blue">Local LLM Inference</div>
+        <div class="skill-chip sc-blue">4-bit Quantization</div>
+        <div class="skill-chip sc-blue">Whisper</div>
       </div>
 
-      <!-- Tab 2: Frameworks & Libraries -->
-      <div class="skill-grid" id="tab-frameworks">
-        <div class="skill-chip sc-cyan">🩵 React</div>
-        <div class="skill-chip sc-cyan">🩵 Node.js</div>
-        <div class="skill-chip sc-cyan">🩵 Flask</div>
-        <div class="skill-chip sc-cyan">🩵 Django</div>
-        <div class="skill-chip sc-cyan">🩵 Express.js</div>
-        <div class="skill-chip sc-cyan">🩵 Bootstrap</div>
-        <div class="skill-chip sc-cyan">🩵 Pandas</div>
-        <div class="skill-chip sc-cyan">🩵 NumPy</div>
-        <div class="skill-chip sc-cyan">🩵 Scikit-Learn</div>
-        <div class="skill-chip sc-cyan">🩵 Matplotlib</div>
-        <div class="skill-chip sc-cyan">🩵 Plotly</div>
-        <div class="skill-chip sc-cyan">🩵 Seaborn</div>
-        <div class="skill-chip sc-cyan">🩵 Selenium</div>
-        <div class="skill-chip sc-cyan">🩵 Beautiful Soup</div>
+      <div class="skill-grid" id="tab-agents" role="tabpanel" aria-labelledby="skill-agents" tabindex="0">
+        <div class="skill-chip sc-cyan">LangGraph</div>
+        <div class="skill-chip sc-cyan">LangChain</div>
+        <div class="skill-chip sc-cyan">Tool Calling</div>
+        <div class="skill-chip sc-cyan">Agent Workflows</div>
+        <div class="skill-chip sc-cyan">Retrieval-Augmented Generation</div>
+        <div class="skill-chip sc-cyan">Semantic Search</div>
+        <div class="skill-chip sc-cyan">Hybrid Retrieval</div>
+        <div class="skill-chip sc-cyan">BM25</div>
+        <div class="skill-chip sc-cyan">Cross-Encoder Reranking</div>
+        <div class="skill-chip sc-cyan">ChromaDB</div>
+        <div class="skill-chip sc-cyan">Sentence Transformers</div>
+        <div class="skill-chip sc-cyan">Conversational Context</div>
+        <div class="skill-chip sc-cyan">Grounded Generation</div>
+        <div class="skill-chip sc-cyan">Citation Validation</div>
       </div>
 
-      <!-- Tab 3: Tools & Platforms -->
-      <div class="skill-grid" id="tab-tools">
-        <div class="skill-chip sc-violet">🟣 Git</div>
-        <div class="skill-chip sc-violet">🟣 GitHub</div>
-        <div class="skill-chip sc-violet">🟣 Power BI</div>
-        <div class="skill-chip sc-violet">🟣 Jupyter</div>
-        <div class="skill-chip sc-violet">🟣 VS Code</div>
-        <div class="skill-chip sc-violet">🟣 Google Colab</div>
-        <div class="skill-chip sc-violet">🟣 Postman</div>
-        <div class="skill-chip sc-violet">🟣 PyCharm</div>
-        <div class="skill-chip sc-violet">🟣 Excel</div>
-        <div class="skill-chip sc-violet">🟣 Tkinter</div>
+      <div class="skill-grid" id="tab-ml" role="tabpanel" aria-labelledby="skill-ml" tabindex="0">
+        <div class="skill-chip sc-violet">Scikit-learn</div>
+        <div class="skill-chip sc-violet">TensorFlow</div>
+        <div class="skill-chip sc-violet">Keras</div>
+        <div class="skill-chip sc-violet">PyTorch</div>
+        <div class="skill-chip sc-violet">XGBoost</div>
+        <div class="skill-chip sc-violet">ANN</div>
+        <div class="skill-chip sc-violet">CNN</div>
+        <div class="skill-chip sc-violet">Regression</div>
+        <div class="skill-chip sc-violet">Classification</div>
+        <div class="skill-chip sc-violet">Clustering</div>
+        <div class="skill-chip sc-violet">Model Evaluation</div>
+        <div class="skill-chip sc-violet">Cross-Validation</div>
+        <div class="skill-chip sc-violet">Hyperparameter Tuning</div>
+      </div>
+
+      <div class="skill-grid" id="tab-vision" role="tabpanel" aria-labelledby="skill-vision" tabindex="0">
+        <div class="skill-chip sc-blue">NLTK</div>
+        <div class="skill-chip sc-blue">spaCy</div>
+        <div class="skill-chip sc-blue">Text Processing</div>
+        <div class="skill-chip sc-blue">Tokenization</div>
+        <div class="skill-chip sc-blue">Named Entity Recognition</div>
+        <div class="skill-chip sc-blue">Sentiment Analysis</div>
+        <div class="skill-chip sc-blue">Image Processing</div>
+        <div class="skill-chip sc-blue">Data Augmentation</div>
+        <div class="skill-chip sc-blue">Feature Extraction</div>
+        <div class="skill-chip sc-blue">Image Classification</div>
+      </div>
+
+      <div class="skill-grid" id="tab-data" role="tabpanel" aria-labelledby="skill-data" tabindex="0">
+        <div class="skill-chip sc-cyan">Python</div>
+        <div class="skill-chip sc-cyan">SQL</div>
+        <div class="skill-chip sc-cyan">NumPy</div>
+        <div class="skill-chip sc-cyan">Pandas</div>
+        <div class="skill-chip sc-cyan">Matplotlib</div>
+        <div class="skill-chip sc-cyan">Seaborn</div>
+        <div class="skill-chip sc-cyan">Plotly</div>
+        <div class="skill-chip sc-cyan">Java</div>
+        <div class="skill-chip sc-cyan">JavaScript</div>
+        <div class="skill-chip sc-cyan">TypeScript</div>
+        <div class="skill-chip sc-cyan">R</div>
+        <div class="skill-chip sc-cyan">Power BI</div>
+        <div class="skill-chip sc-cyan">Excel</div>
+        <div class="skill-chip sc-cyan">Jupyter Notebook</div>
+        <div class="skill-chip sc-cyan">Google Colab</div>
+      </div>
+
+      <div class="skill-grid" id="tab-engineering" role="tabpanel" aria-labelledby="skill-engineering" tabindex="0">
+        <div class="skill-chip sc-violet">FastAPI</div>
+        <div class="skill-chip sc-violet">Flask</div>
+        <div class="skill-chip sc-violet">React</div>
+        <div class="skill-chip sc-violet">Gradio</div>
+        <div class="skill-chip sc-violet">REST APIs</div>
+        <div class="skill-chip sc-violet">PostgreSQL</div>
+        <div class="skill-chip sc-violet">SQLite</div>
+        <div class="skill-chip sc-violet">Git</div>
+        <div class="skill-chip sc-violet">GitHub</div>
+        <div class="skill-chip sc-violet">pytest</div>
+        <div class="skill-chip sc-violet">Docker</div>
+        <div class="skill-chip sc-violet">Modal</div>
+        <div class="skill-chip sc-violet">uv</div>
+        <div class="skill-chip sc-violet">Node.js</div>
+        <div class="skill-chip sc-violet">Django</div>
+        <div class="skill-chip sc-violet">Express.js</div>
+        <div class="skill-chip sc-violet">HTML5</div>
+        <div class="skill-chip sc-violet">CSS3</div>
+        <div class="skill-chip sc-violet">Bootstrap</div>
+        <div class="skill-chip sc-violet">Selenium</div>
+        <div class="skill-chip sc-violet">Beautiful Soup</div>
+        <div class="skill-chip sc-violet">Postman</div>
       </div>
 
     </div><!-- /section-inner -->
@@ -739,10 +780,7 @@
 
   <!-- ═══════════════════════════════════════════
        CERTIFICATES SECTION
-       3-column grid of 4 certificate cards.
-       Each card: image top (16:9) + body below.
-       4th card (ML A-Z) uses progress placeholder
-       until the certificate is earned.
+       Five certificate cards with links to the original images.
   ═══════════════════════════════════════════ -->
   <section class="section certs-section alt-bg" id="certificates">
     <div class="section-inner">
@@ -751,14 +789,121 @@
       <div class="section-header reveal">
         <div class="chip chip-cyan">// my.certificates</div>
         <h2 class="section-title">Certifications</h2>
-        <p class="section-sub">Verified learning from Microsoft and industry-leading instructors</p>
+        <p class="section-sub">Completed courses and certifications from Microsoft and Udemy</p>
       </div>
 
       <div class="certs-grid">
 
         <!-- ── Certificate 1: Python Bootcamp ── -->
         <div class="cert-card glass-card reveal">
-          <div class="cert-img-wrap">
+          <a class="cert-img-wrap" href="assets/img/cert-ml-az.png" target="_blank" rel="noopener" aria-label="View certificate for Machine Learning A–Z [2026]: ML, DL, AI with AWS, Python &amp; R">
+            <!-- 📸 Replace with screenshot of your Udemy Machine Learning A-Z certificate -->
+            <img
+              src="assets/img/cert-ml-az.png"
+              alt="Machine Learning A-Z Certificate"
+              loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=cert-img-fallback>🤖 ML A-Z</div>'"
+            />
+          </a>
+          <div class="cert-body">
+            <div class="cert-status status-complete">✅ Completed</div>
+            <h3 class="cert-title">Machine Learning A–Z [2026]: ML, DL, AI with AWS, Python &amp; R</h3>
+            <div class="cert-issuer">Udemy · Kirill Eremenko &amp; Hadelin de Ponteves</div>
+            <div class="cert-date">July 15, 2026</div>
+            <div class="cert-skills">
+              <span class="tag tag-blue">Regression</span>
+              <span class="tag tag-blue">Classification</span>
+              <span class="tag tag-cyan">Clustering</span>
+              <span class="tag tag-cyan">NLP</span>
+              <span class="tag tag-violet">Deep Learning</span>
+              <span class="tag tag-violet">XGBoost</span>
+              <span class="tag tag-muted">AWS SageMaker</span>
+              <span class="tag tag-muted">R</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-card glass-card reveal reveal-d1">
+          <a class="cert-img-wrap" href="assets/img/cert-azure.png" target="_blank" rel="noopener" aria-label="View certificate for Microsoft Azure AI Fundamentals (AI-900)">
+            <!-- 📸 Replace with screenshot of your Microsoft Azure AI-900 certificate -->
+            <img
+              src="assets/img/cert-azure.png"
+              alt="Microsoft Azure AI Fundamentals Certificate"
+              loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=cert-img-fallback>☁️ Azure AI-900</div>'"
+            />
+          </a>
+          <div class="cert-body">
+            <div class="cert-status status-complete">✅ Completed</div>
+            <h3 class="cert-title">Microsoft Azure AI Fundamentals (AI-900)</h3>
+            <div class="cert-issuer">Microsoft</div>
+            <div class="cert-date">April 30, 2026</div>
+            <div class="cert-skills">
+              <span class="tag tag-blue">Azure AI</span>
+              <span class="tag tag-cyan">Machine Learning Concepts</span>
+              <span class="tag tag-violet">Computer Vision</span>
+              <span class="tag tag-violet">NLP</span>
+              <span class="tag tag-muted">Generative AI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-card glass-card reveal reveal-d2">
+          <a class="cert-img-wrap" href="assets/img/cert-powerbi.png" target="_blank" rel="noopener" aria-label="View certificate for Microsoft Power BI Desktop for Business Intelligence">
+            <!-- 📸 Replace with screenshot of your Udemy Power BI certificate -->
+            <img
+              src="assets/img/cert-powerbi.png"
+              alt="Power BI Desktop Certificate"
+              loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=cert-img-fallback>📊 Power BI</div>'"
+            />
+          </a>
+          <div class="cert-body">
+            <div class="cert-status status-complete">✅ Completed</div>
+            <h3 class="cert-title">Microsoft Power BI Desktop for Business Intelligence</h3>
+            <div class="cert-issuer">Udemy · Maven Analytics</div>
+            <div class="cert-date">January 3, 2026</div>
+            <div class="cert-skills">
+              <span class="tag tag-blue">Power BI</span>
+              <span class="tag tag-cyan">DAX</span>
+              <span class="tag tag-cyan">Data Modeling</span>
+              <span class="tag tag-violet">ETL</span>
+              <span class="tag tag-violet">Dashboards</span>
+              <span class="tag tag-muted">Power Query</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-card glass-card reveal">
+          <a class="cert-img-wrap" href="assets/img/cert-webdev.png" target="_blank" rel="noopener" aria-label="View certificate for The Complete Full-Stack Web Development Bootcamp">
+            <!-- 📸 Replace with screenshot of your Udemy Web Dev certificate -->
+            <img
+              src="assets/img/cert-webdev.png"
+              alt="Complete Web Development Certificate"
+              loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=cert-img-fallback>🌐 Web Dev</div>'"
+            />
+          </a>
+          <div class="cert-body">
+            <div class="cert-status status-complete">✅ Completed</div>
+            <h3 class="cert-title">The Complete Full-Stack Web Development Bootcamp</h3>
+            <div class="cert-issuer">Udemy · Angela Yu</div>
+            <div class="cert-date">October 25, 2025</div>
+            <div class="cert-skills">
+              <span class="tag tag-blue">HTML5</span>
+              <span class="tag tag-blue">CSS3</span>
+              <span class="tag tag-blue">JavaScript</span>
+              <span class="tag tag-cyan">React</span>
+              <span class="tag tag-cyan">Node.js</span>
+              <span class="tag tag-violet">PostgreSQL</span>
+              <span class="tag tag-muted">REST APIs</span>
+              <span class="tag tag-muted">Bootstrap</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-card glass-card reveal reveal-d1">
+          <a class="cert-img-wrap" href="assets/img/cert-python.png" target="_blank" rel="noopener" aria-label="View certificate for 100 Days of Code: The Complete Python Pro Bootcamp">
             <!-- 📸 Replace with screenshot of your Udemy Python certificate -->
             <img
               src="assets/img/cert-python.png"
@@ -766,12 +911,12 @@
               loading="lazy"
               onerror="this.parentElement.innerHTML='<div class=cert-img-fallback>🐍 Python</div>'"
             />
-          </div>
+          </a>
           <div class="cert-body">
             <div class="cert-status status-complete">✅ Completed</div>
-            <h3 class="cert-title">100 Days of Code — Python Pro Bootcamp</h3>
+            <h3 class="cert-title">100 Days of Code: The Complete Python Pro Bootcamp</h3>
             <div class="cert-issuer">Udemy · Angela Yu</div>
-            <div class="cert-date">📅 2024</div>
+            <div class="cert-date">September 14, 2025</div>
             <div class="cert-skills">
               <span class="tag tag-blue">Python</span>
               <span class="tag tag-cyan">Flask</span>
@@ -786,118 +931,13 @@
           </div>
         </div>
 
-        <!-- ── Certificate 2: Power BI ── -->
-        <div class="cert-card glass-card reveal reveal-d1">
-          <div class="cert-img-wrap">
-            <!-- 📸 Replace with screenshot of your Udemy Power BI certificate -->
-            <img
-              src="assets/img/cert-powerbi.png"
-              alt="Power BI Desktop Certificate"
-              loading="lazy"
-              onerror="this.parentElement.innerHTML='<div class=cert-img-fallback>📊 Power BI</div>'"
-            />
-          </div>
-          <div class="cert-body">
-            <div class="cert-status status-complete">✅ Completed</div>
-            <h3 class="cert-title">Microsoft Power BI Desktop — Maven Analytics</h3>
-            <div class="cert-issuer">Udemy · Maven Analytics</div>
-            <div class="cert-date">📅 2025</div>
-            <div class="cert-skills">
-              <span class="tag tag-blue">Power BI</span>
-              <span class="tag tag-cyan">DAX</span>
-              <span class="tag tag-cyan">Data Modeling</span>
-              <span class="tag tag-violet">ETL</span>
-              <span class="tag tag-violet">Dashboards</span>
-              <span class="tag tag-muted">Power Query</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- ── Certificate 3: Web Dev Bootcamp ── -->
-        <div class="cert-card glass-card reveal reveal-d2">
-          <div class="cert-img-wrap">
-            <!-- 📸 Replace with screenshot of your Udemy Web Dev certificate -->
-            <img
-              src="assets/img/cert-webdev.png"
-              alt="Complete Web Development Certificate"
-              loading="lazy"
-              onerror="this.parentElement.innerHTML='<div class=cert-img-fallback>🌐 Web Dev</div>'"
-            />
-          </div>
-          <div class="cert-body">
-            <div class="cert-status status-complete">✅ Completed</div>
-            <h3 class="cert-title">Complete Web Development Bootcamp</h3>
-            <div class="cert-issuer">Udemy · Angela Yu</div>
-            <div class="cert-date">📅 2025-2026</div>
-            <div class="cert-skills">
-              <span class="tag tag-blue">HTML5</span>
-              <span class="tag tag-blue">CSS3</span>
-              <span class="tag tag-blue">JavaScript</span>
-              <span class="tag tag-cyan">React</span>
-              <span class="tag tag-cyan">Node.js</span>
-              <span class="tag tag-violet">PostgreSQL</span>
-              <span class="tag tag-muted">REST APIs</span>
-              <span class="tag tag-muted">Bootstrap</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- ── Certificate 5: Machine Learning A-Z ── -->
-        <div class="cert-card glass-card reveal reveal-d1">
-          <div class="cert-img-wrap">
-            <!-- 📸 Replace with screenshot of your Udemy Machine Learning A-Z certificate -->
-            <img
-              src="assets/img/cert-ml-az.png"
-              alt="Machine Learning A-Z Certificate"
-              loading="lazy"
-              onerror="this.parentElement.innerHTML='<div class=cert-img-fallback>🤖 ML A-Z</div>'"
-            />
-          </div>
-          <div class="cert-body">
-            <div class="cert-status status-complete">✅ Completed</div>
-            <h3 class="cert-title">Machine Learning A–Z: AI, Python, R &amp; AWS</h3>
-            <div class="cert-issuer">Udemy · Kirill Eremenko &amp; Hadelin de Ponteves</div>
-            <div class="cert-date">📅 2026</div>
-            <div class="cert-skills">
-              <span class="tag tag-blue">Regression</span>
-              <span class="tag tag-blue">Classification</span>
-              <span class="tag tag-cyan">Clustering</span>
-              <span class="tag tag-cyan">NLP</span>
-              <span class="tag tag-violet">Deep Learning</span>
-              <span class="tag tag-violet">XGBoost</span>
-              <span class="tag tag-muted">AWS SageMaker</span>
-              <span class="tag tag-muted">R</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- ── Certificate 4: Microsoft Azure AI Fundamentals ── -->
-        <div class="cert-card glass-card reveal">
-          <div class="cert-img-wrap">
-            <!-- 📸 Replace with screenshot of your Microsoft Azure AI-900 certificate -->
-            <img
-              src="assets/img/cert-azure.png"
-              alt="Microsoft Azure AI Fundamentals Certificate"
-              loading="lazy"
-              onerror="this.parentElement.innerHTML='<div class=cert-img-fallback>☁️ Azure AI-900</div>'"
-            />
-          </div>
-          <div class="cert-body">
-            <div class="cert-status status-complete">✅ Completed</div>
-            <h3 class="cert-title">Microsoft Azure AI Fundamentals (AI-900)</h3>
-            <div class="cert-issuer">Microsoft</div>
-            <div class="cert-date">📅 2026</div>
-            <div class="cert-skills">
-              <span class="tag tag-blue">Azure AI</span>
-              <span class="tag tag-cyan">Machine Learning Concepts</span>
-              <span class="tag tag-violet">Computer Vision</span>
-              <span class="tag tag-violet">NLP</span>
-              <span class="tag tag-muted">Generative AI</span>
-            </div>
-          </div>
-        </div>
-
       </div><!-- /certs-grid -->
+      <div class="coursework reveal">
+        <h3 class="about-heading">LLM Engineering coursework</h3>
+        <p class="about-bio">I’m studying LLM engineering, RAG and AI agents through Udemy’s
+          AI Engineer Core Track. I’ve applied the exercises in FlightAI and Insurellm-RAG.
+          I’m continuing this training alongside my projects.</p>
+      </div>
     </div><!-- /section-inner -->
   </section><!-- /certificates -->
 
@@ -918,7 +958,7 @@
       <div class="section-header reveal">
         <div class="chip chip-blue">// contact.me</div>
         <h2 class="section-title">Get In Touch</h2>
-        <p class="section-sub">Open to collaborations, opportunities, and interesting conversations.</p>
+        <p class="section-sub">I’m looking for AI/ML internships and junior AI engineering roles. I’m also open to collaborations in generative AI, AI agents, machine learning and data science.</p>
       </div>
 
       <div class="contact-grid">
@@ -926,65 +966,66 @@
         <!-- ── Email ── -->
         <a href="mailto:kalzyr61@gmail.com"
            class="contact-card glass-card reveal cc-blue">
-          <div class="cc-icon">✉️</div>
+          <div class="cc-icon" aria-hidden="true">✉️</div>
           <div class="cc-content">
             <div class="cc-label">Email</div>
             <div class="cc-value">kalzyr61@gmail.com</div>
           </div>
-          <div class="cc-arrow">→</div> <!-- Slides right on hover -->
+          <div class="cc-arrow" aria-hidden="true">→</div> <!-- Slides right on hover -->
         </a>
 
         <!-- ── LinkedIn ── -->
         <a href="https://linkedin.com/in/khaled-alzeer-60787b322"
            target="_blank" rel="noopener noreferrer"
            class="contact-card glass-card reveal reveal-d1 cc-cyan">
-          <div class="cc-icon">💼</div>
+          <div class="cc-icon" aria-hidden="true">💼</div>
           <div class="cc-content">
             <div class="cc-label">LinkedIn</div>
             <div class="cc-value">Khaled Alzeer</div>
           </div>
-          <div class="cc-arrow">→</div>
+          <div class="cc-arrow" aria-hidden="true">→</div>
         </a>
 
         <!-- ── GitHub ── -->
         <a href="https://github.com/khaledAlzeer"
            target="_blank" rel="noopener noreferrer"
            class="contact-card glass-card reveal reveal-d2 cc-violet">
-          <div class="cc-icon">🐙</div>
+          <div class="cc-icon" aria-hidden="true">🐙</div>
           <div class="cc-content">
             <div class="cc-label">GitHub</div>
             <div class="cc-value">khaledAlzeer</div>
           </div>
-          <div class="cc-arrow">→</div>
+          <div class="cc-arrow" aria-hidden="true">→</div>
         </a>
 
         <!-- ── Codeforces ── -->
         <a href="https://codeforces.com/profile/Khaled_Alzeer05"
            target="_blank" rel="noopener noreferrer"
            class="contact-card glass-card reveal cc-blue">
-          <div class="cc-icon">🏆</div>
+          <div class="cc-icon" aria-hidden="true">🏆</div>
           <div class="cc-content">
             <div class="cc-label">Codeforces</div>
             <div class="cc-value">Khaled_Alzeer05</div>
           </div>
-          <div class="cc-arrow">→</div>
+          <div class="cc-arrow" aria-hidden="true">→</div>
         </a>
 
         <!-- ── WhatsApp ── -->
         <a href="https://wa.me/962791139710"
            target="_blank" rel="noopener noreferrer"
            class="contact-card glass-card reveal reveal-d1 cc-green">
-          <div class="cc-icon">💬</div>
+          <div class="cc-icon" aria-hidden="true">💬</div>
           <div class="cc-content">
             <div class="cc-label">WhatsApp</div>
             <div class="cc-value">+962 791 139 710</div>
           </div>
-          <div class="cc-arrow">→</div>
+          <div class="cc-arrow" aria-hidden="true">→</div>
         </a>
 
       </div><!-- /contact-grid -->
     </div><!-- /section-inner -->
   </section><!-- /contact -->
+  </main>
 
 
   <!-- ═══════════════════════════════════════════
@@ -1007,7 +1048,7 @@
       </div>
 
       <!-- Center: Nav links — same sections as navbar -->
-      <nav class="footer-links">
+      <nav class="footer-links" aria-label="Footer navigation">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
@@ -1021,8 +1062,8 @@
         <!-- GitHub -->
         <a href="https://github.com/khaledAlzeer"
            target="_blank" rel="noopener noreferrer"
-           title="GitHub">
-          <svg viewBox="0 0 24 24" fill="currentColor">
+           title="GitHub" aria-label="GitHub">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
             <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
           </svg>
         </a>
@@ -1030,8 +1071,8 @@
         <!-- LinkedIn -->
         <a href="https://linkedin.com/in/khaled-alzeer-60787b322"
            target="_blank" rel="noopener noreferrer"
-           title="LinkedIn">
-          <svg viewBox="0 0 24 24" fill="currentColor">
+           title="LinkedIn" aria-label="LinkedIn">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
             <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
           </svg>
         </a>
@@ -1039,8 +1080,8 @@
         <!-- Codeforces -->
         <a href="https://codeforces.com/profile/Khaled_Alzeer05"
            target="_blank" rel="noopener noreferrer"
-           title="Codeforces">
-          <svg viewBox="0 0 24 24" fill="currentColor">
+           title="Codeforces" aria-label="Codeforces">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
             <path d="M4.5 7.5A1.5 1.5 0 013 6V3a1.5 1.5 0 011.5-1.5h3A1.5 1.5 0 019 3v3A1.5 1.5 0 017.5 7.5h-3zm6 9A1.5 1.5 0 019 15V3a1.5 1.5 0 011.5-1.5h3A1.5 1.5 0 0115 3v12a1.5 1.5 0 01-1.5 1.5h-3zm6 3A1.5 1.5 0 0115 18V9a1.5 1.5 0 011.5-1.5h3A1.5 1.5 0 0121 9v9a1.5 1.5 0 01-1.5 1.5h-3z"/>
           </svg>
         </a>
@@ -1050,7 +1091,7 @@
 
     <!-- Copyright line — below the main footer row -->
     <div class="footer-copy">
-      © 2026 Khaled Alzeer · Built with ☕ &amp; 💙 · All rights reserved
+      © 2026 Khaled Alzeer · All rights reserved
     </div>
 
   </footer><!-- /footer -->

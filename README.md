@@ -1,98 +1,45 @@
-# Khaled Alzeer — Portfolio Website
+# Khaled Alzeer — AI & Data Science Student
 
-A personal portfolio website for **Khaled Alzeer**, AI & Data Science student at Al-Zaytoonah University of Jordan (ZUJ). Built to showcase Machine Learning projects, technical skills, and certifications.
+[Live portfolio](https://khaledalzeer.github.io/portfolio/) · [Download CV](https://khaledalzeer.github.io/portfolio/assets/Khaled_Alzeer_CV.pdf)
 
-🔗 **Live Demo:** [khaledalzeer.github.io/portfolio](https://khaledalzeer.github.io/portfolio)
+I’m a fourth-year Artificial Intelligence and Data Science student at Al-Zaytoonah University of Jordan in Amman. I started my Bachelor of Science in 2023 and expect to graduate in 2027. I’m interested in AI/ML internships and junior AI engineering roles.
 
----
+I build applications that run local language models, call tools and retrieve evidence for answers. My projects span LLM engineering, AI agents, retrieval-augmented generation (RAG), machine learning, deep learning and computer vision.
 
-## 📸 Preview
+## Featured projects
 
-_add a screenshot or GIF of the site here, e.g._
-`![Portfolio Preview](assets/img/preview.png)`
+1. [RegisterGuard](https://github.com/khaledAlzeer/Register-Guard) — bilingual academic advising with a 61-course catalog. The [team project](https://github.com/loplop05/Register-Guard) has a [static demo](https://khaledalzeer.github.io/Register-Guard/) with saved results. The full AI Advisor requires authorization.
+2. [Insurellm-RAG](https://github.com/khaledAlzeer/Insurellm-RAG) — local conversational retrieval with reranking and citation validation.
+3. [FlightAI](https://github.com/khaledAlzeer/airline_ai_assistant) — a tool-calling airline assistant with SQLite and a [multimodal extension](https://github.com/khaledAlzeer/multimodal-airline-ai-assistant).
+4. [AI Meeting Minutes Generator](https://github.com/khaledAlzeer/ai-meeting-minutes-generator) — Whisper transcription and structured minutes using Llama 3.2.
+5. [Machine Learning Classification Model Selection](https://github.com/khaledAlzeer/machine-learning-classification-model-selection) — comparison of seven classifiers on the Wisconsin Breast Cancer dataset.
+6. [Cat vs Dog CNN Image Classification](https://github.com/khaledAlzeer/Cat-Dog-CNN-Image-Classification) — image preprocessing, augmentation, training and evaluation.
 
----
+## Portfolio statistics
 
-## ✨ Features
+The [GitHub profile](https://github.com/khaledAlzeer) and [public repository inventory](https://api.github.com/users/khaledAlzeer/repos?type=owner&per_page=100) listed 81 repositories on December 31, 2026. This includes a fork and practice exercises. The featured project count reflects the six cards above.
 
-- **Animated hero section** with a code-terminal visual and typewriter role text
-- **Scroll-reveal animations** across all sections
-- **Tabbed skills grid** — Languages / Frameworks & Data / Tools
-- **Project cards** linking directly to GitHub repositories
-- **Certificates section** with completed and in-progress states
-- **Contact grid** with direct links to Email, LinkedIn, GitHub, Codeforces, and WhatsApp
-- **Fully responsive** — mobile slide-in drawer navigation
-- **Downloadable CV** in a matching, print-ready design
+The technology count covers 52 distinct languages, tools, libraries, models and platforms across the six skill tabs. The breakdown is 5 for LLM engineering, 4 for agents and RAG, 5 for machine learning, 2 for NLP and computer vision, 15 for programming and data science, and 21 for application development. General concepts and techniques are excluded.
 
----
+The five completed credentials are documented in [assets/img](assets/img). The LLM engineering coursework is ongoing and excluded from that count.
 
-## 🛠️ Built With
+## Running locally
 
-- **HTML5** — semantic structure
-- **CSS3** — custom properties, animations, glassmorphism cards
-- **Vanilla JavaScript** — cursor effects, typewriter, scroll reveal, tab switching, mobile drawer
-- **Google Fonts** — JetBrains Mono, Inter, Cinzel
+The site uses HTML, CSS and vanilla JavaScript, with Inter, Cinzel and JetBrains Mono from Google Fonts. From the repository root, run:
 
-No frameworks, no build step — just open and go.
-
----
-
-## 📁 Project Structure
-
-```
-.
-├── index.html          # Main portfolio page
-├── cv.html             # Standalone, print-ready CV
-├── style.css            # All styling
-├── script.js             # Cursor, typewriter, reveal, tabs, drawer logic
-└── assets/
-    └── img/
-        ├── profile.png
-        ├── cert-python.png
-        ├── cert-powerbi.png
-        ├── cert-webdev.png
-        ├── cert-azure.png
-        └── cert-ml-az.png
-```
-
----
-
-## 🚀 Running Locally
-
-No dependencies needed — it's static HTML/CSS/JS.
-
-```bash
-git clone https://github.com/khaledAlzeer/portfolio.git
-cd portfolio
-```
-
-Then just open `index.html` in your browser, or serve it locally:
-
-```bash
+```sh
 python -m http.server 8000
 ```
 
-Visit `http://localhost:8000`.
+Open [localhost:8000](http://localhost:8000). GitHub Pages publishes the root of the `main` branch directly.
 
----
+## Project structure
 
-## 🌐 Deployment
-
-This site is ready to deploy on any static host:
-
-- **GitHub Pages** — enable Pages in repo Settings → Pages → Deploy from branch
-- **Vercel** — import the repo, no build command needed
-- **Netlify** — drag-and-drop the folder or connect the repo
-
----
-
-## 🎓 About
-
-3rd-year AI & Data Science student focused on Machine Learning, NLP, Computer Vision, and Generative AI. Building intelligent systems that bridge software engineering and AI to solve real-world problems.
-
-**Certifications:** Microsoft Azure AI Fundamentals (AI-900) · Machine Learning A–Z (AI, Python, R & AWS) · Power BI Desktop · Complete Web Development Bootcamp · 100 Days of Code (Python)
-
----
+- `index.html` contains the profile, skills, project cards, certificate links and contact details.
+- `style.css` defines the dark theme, responsive layout and reduced-motion styles.
+- `script.js` handles the typewriter, marquee, scroll reveals, keyboard-accessible tabs and mobile menu.
+- `assets/img/` contains the portrait and five certificate images.
+- `assets/Khaled_Alzeer_CV.pdf` is the published CV.
 
 ## 📬 Contact
 

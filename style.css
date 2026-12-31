@@ -24,14 +24,14 @@
   /* ── Text Colors ─────────────────────────────
      Three levels: primary, secondary, muted */
   --t1: #f1f5ff;   /* Primary text — headings, important content */
-  --t2: #8b96b0;   /* Secondary text — body, descriptions */
-  --t3: #4a5568;   /* Muted text — labels, comments, placeholders */
+  --t2: #a1acc5;   /* Secondary text — body, descriptions */
+  --t3: #94a3bc;   /* Muted text — labels, comments, placeholders */
 
   /* ── Accent Colors ───────────────────────────
      Three accent colors + their glow variants */
-  --a1:      #2563eb;               /* Electric blue — CTA, links, active */
+  --a1:      #78a6ff;               /* Electric blue — CTA, links, active */
   --a2:      #06b6d4;               /* Cyan — hover highlights, borders */
-  --a3:      #8b5cf6;               /* Violet — ML/AI badges, accents */
+  --a3:      #b59aff;               /* Violet — ML/AI badges, accents */
   --a1-glow: rgba(37, 99, 235, 0.28);  /* Blue glow for shadows */
   --a2-glow: rgba(6, 182, 212, 0.22);  /* Cyan glow for hover effects */
 
@@ -42,7 +42,8 @@
 
   /* ── Main Gradient ───────────────────────────
      Used in buttons, headings, name mark, borders */
-  --grad: linear-gradient(120deg, #2563eb, #06b6d4, #8b5cf6);
+  --grad: linear-gradient(120deg, var(--a1), #38d4ef, var(--a3));
+  --action-gradient: linear-gradient(135deg, #1d4ed8, #087185, #6d38c9);
 }
 
 
@@ -67,7 +68,6 @@ body {
   background: #060810;
   color: var(--t1);
   overflow-x: hidden;
-  cursor: none; /* Hidden — replaced by custom JS cursor */
 
   /* Layered background:
      Layer 1 — subtle dot grid for texture and depth
@@ -86,6 +86,11 @@ body {
   background-color: #060810;
   background-attachment: fixed; /* Parallax-like fixed background */
 }
+
+/* Keep keyboard focus visible against the dark surfaces. */
+:focus-visible { outline: 3px solid #67e8f9; outline-offset: 4px; }
+section { scroll-margin-top: 96px; }
+section:focus { outline: none; }
 
 /* ── Text Selection Color ── */
 ::selection {
@@ -184,7 +189,7 @@ body {
   position: fixed;
   width: 8px;
   height: 8px;
-  background: linear-gradient(135deg, var(--a1), var(--a2));
+  background: var(--action-gradient);
   border-radius: 50%;
   pointer-events: none; /* Never blocks clicks */
   z-index: 9999;
@@ -203,6 +208,14 @@ body {
   z-index: 9998;
   transform: translate(-50%, -50%);
   transition: width 0.3s var(--e1), height 0.3s var(--e1), border-color 0.3s var(--e1);
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  body, a, button, .proj-card, .skill-chip { cursor: none; }
+}
+
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .cursor-dot, .cursor-ring { display: none; }
 }
 
 /* Hover state — triggered by JS on interactive elements */
@@ -359,9 +372,9 @@ body {
   padding: 3px 10px;
   border-radius: 9999px;
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.60rem;
+  font-size: 0.65rem;
   font-weight: 700;
-  letter-spacing: 0.10em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
@@ -389,13 +402,13 @@ body {
   font-weight: 700;
   color: #fff;
   text-decoration: none;
-  background: linear-gradient(135deg, var(--a1), var(--a2), var(--a3));
+  background: var(--action-gradient);
   background-size: 200% auto;
   box-shadow: 0 4px 24px var(--a1-glow);
   transition: all 0.3s var(--e2);
   position: relative;
   overflow: hidden; /* Clip the shimmer ::after element */
-  cursor: none;
+  cursor: pointer;
 }
 
 /* Shimmer overlay — animated light sweep on hover */
@@ -432,7 +445,7 @@ body {
   border: 1px solid var(--line2);
   backdrop-filter: blur(12px);
   transition: all 0.3s var(--e1);
-  cursor: none;
+  cursor: pointer;
 }
 .btn-ghost:hover {
   background: rgba(16,24,42,0.95);
@@ -442,7 +455,7 @@ body {
 }
 
 /* ── Nav CTA Button (btn-nav) ──
-   Compact gradient button — desktop navbar "Hire Me →" */
+   Compact gradient button — desktop navbar "Contact Me →" */
 .btn-nav {
   display: inline-flex;
   align-items: center;
@@ -453,11 +466,11 @@ body {
   font-weight: 700;
   color: #fff;
   text-decoration: none;
-  background: linear-gradient(135deg, var(--a1), var(--a2));
+  background: var(--action-gradient);
   background-size: 200% auto;
   box-shadow: 0 2px 12px var(--a1-glow);
   transition: all 0.3s var(--e2);
-  cursor: none;
+  cursor: pointer;
   white-space: nowrap;
 }
 .btn-nav:hover {
@@ -479,7 +492,7 @@ body {
   color: var(--t2);
   backdrop-filter: blur(12px);
   transition: all 0.3s var(--e2);
-  cursor: none;
+  cursor: pointer;
   text-decoration: none;
 }
 .icon-btn svg { width: 18px; height: 18px; }
@@ -581,7 +594,7 @@ body {
   animation: gs 5s linear infinite;
 }
 
-/* "// AI Student & Developer" subtitle */
+/* "// AI & Data Science Student" subtitle */
 .nav-sub {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.63rem;
@@ -630,7 +643,7 @@ body {
   background: var(--card);
   border: 1px solid var(--line2);
   border-radius: 10px;
-  cursor: none;
+  cursor: pointer;
   padding: 8px;
   transition: all 0.3s var(--e1);
   flex-shrink: 0;
@@ -685,6 +698,7 @@ body {
   top: 0; right: 0;
   width: 280px;
   height: 100%;
+  overflow-y: auto;
   z-index: 299;
   background: rgba(10, 14, 28, 0.98);
   backdrop-filter: blur(40px);
@@ -726,7 +740,7 @@ body {
   border-radius: 8px;
   color: var(--t2);
   font-size: 1rem;
-  cursor: none;
+  cursor: pointer;
   transition: all 0.2s var(--e1);
   flex-shrink: 0;
 }
@@ -823,7 +837,7 @@ body {
   position: relative;
   z-index: 2;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 64px;
   align-items: center;
   max-width: 1100px;
@@ -836,7 +850,7 @@ body {
 /* Large animated gradient name */
 .hero-name {
   font-family: 'Cinzel', serif;
-  font-size: clamp(2.4rem, 6vw, 5rem);
+  font-size: clamp(2.4rem, 5.1vw, 4.5rem);
   font-weight: 900;
   line-height: 1.05;
   background: var(--grad);
@@ -848,7 +862,7 @@ body {
   margin-bottom: 16px;
 }
 
-/* Typewriter role line: "> Python Developer|" */
+/* Animated focus areas */
 .hero-role {
   font-family: 'JetBrains Mono', monospace;
   font-size: 1.1rem;
@@ -884,7 +898,7 @@ body {
 /* Social icon buttons row */
 .hero-socials { display: flex; gap: 10px; flex-wrap: wrap; }
 
-/* ���─ Right Column: Terminal ── */
+/* Right column: terminal */
 .hero-terminal-wrap {
   position: relative;
   display: flex;
@@ -909,7 +923,7 @@ body {
 
 /* Each float has a custom rotation and animation timing */
 .cf1 { top: -30px; right: 10px;  --rot: -3deg; animation: cfloat 8s  ease-in-out infinite; }
-.cf2 { bottom: 30px; right: -20px; --rot:  2deg; animation: cfloat 10s ease-in-out infinite; animation-delay: -3s; }
+.cf2 { bottom: -24px; right: 10px; --rot:  2deg; animation: cfloat 10s ease-in-out infinite; animation-delay: -3s; }
 .cf3 { top: -20px; left: -30px;  --rot: -1deg; animation: cfloat 12s ease-in-out infinite; animation-delay: -6s; }
 
 /* ── Terminal Window ── */
@@ -954,19 +968,19 @@ body {
 .term-body {
   padding: 20px 20px 24px;
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.76rem;
+  font-size: clamp(0.7rem, 1.1vw, 0.8rem);
   line-height: 1.85;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
-/* Each line of code */
-.term-line { display: block; white-space: pre; }
+/* Use the terminal font for the entire code sample. */
+.term-body code { font: inherit; }
 
 /* ── Syntax Highlighting Colors ── */
 .t-kw      { color: var(--a3); }    /* Keywords: import, def, class → violet */
-.t-cl      { color: var(--a1); }    /* Class names → blue */
 .t-fn      { color: var(--a2); }    /* Function names → cyan */
 .t-str     { color: #86efac; }      /* Strings → green */
-.t-num     { color: #fb923c; }      /* Numbers → orange */
 .t-comment { color: var(--t3); }    /* Comments → muted gray */
 
 /* Blinking block cursor at end of last terminal line */
@@ -996,9 +1010,9 @@ body {
 /* Outer track — hides overflow */
 .marquee-track {
   display: flex;
-  width: 100%;
-  overflow: hidden;
-  direction: ltr; /* Always LTR regardless of page direction */
+  direction: ltr;
+  width: max-content;
+  animation: scroll 50s linear infinite;
 }
 
 /* Inner strip — content duplicated for seamless loop */
@@ -1006,9 +1020,10 @@ body {
   display: flex;
   align-items: center;
   white-space: nowrap;
-  animation: scroll 40s linear infinite;
   flex-shrink: 0;
 }
+
+.marquee-wrap:hover .marquee-track { animation-play-state: paused; }
 
 /* Individual skill names */
 .marquee-inner span {
@@ -1044,7 +1059,7 @@ body {
   font-family: 'Cinzel', serif;
   font-size: clamp(1.8rem, 3.2vw, 2.8rem);
   font-weight: 800;
-  background: linear-gradient(135deg, #2563eb, #06b6d4, #8b5cf6);
+  background: var(--grad);
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
@@ -1069,7 +1084,7 @@ body {
 /* Two-column grid: card left, bio text right */
 .about-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 64px;
   align-items: start;
 }
@@ -1127,7 +1142,7 @@ body {
   color: var(--t1);
 }
 
-/* "// AI Student & Developer" below name */
+/* "// AI & Data Science Student" below name */
 .about-sub {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.70rem;
@@ -1142,7 +1157,7 @@ body {
   border-radius: 10px;
   padding: 8px 14px;
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   color: var(--t2);
   text-align: left;
 }
@@ -1181,7 +1196,7 @@ body {
 /* Label under number */
 .stat-label {
   font-family: 'Inter', sans-serif;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   color: var(--t3);
   margin-top: 4px;
 }
@@ -1221,11 +1236,11 @@ body {
 /* Left side label: "LOCATION", "UNIVERSITY", etc. */
 .detail-label {
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   color: var(--t3);
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  min-width: 90px;
+  flex: 0 0 90px;
 }
 
 /* Right side value */
@@ -1235,19 +1250,9 @@ body {
   color: var(--t1);
 }
 
-/* "Open to opportunities" with pulsing green dot */
-.status-open { display: flex; align-items: center; gap: 8px; }
-.status-dot {
-  width: 8px; height: 8px;
-  border-radius: 50%;
-  background: #22c55e;
-  animation: pulse 2s ease-in-out infinite;
-}
-
-
 /* ════════════════════════════════════════════
    17. SKILLS SECTION
-       Three tabbed grids: Languages / Frameworks / Tools
+       Six tabbed skill categories
    ════════════════════════════════════════════ */
 
 /* Tab buttons row */
@@ -1261,7 +1266,7 @@ body {
 
 /* Individual tab button */
 .tab-btn {
-  padding: 10px 24px;
+  padding: 10px 18px;
   border-radius: 9999px;
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.78rem;
@@ -1269,14 +1274,14 @@ body {
   border: 1px solid var(--line2);
   background: var(--card);
   color: var(--t2);
-  cursor: none;
+  cursor: pointer;
   transition: all 0.3s var(--e1);
 }
 .tab-btn:hover { border-color: var(--a2); color: var(--a2); }
 
 /* Active tab: gradient fill */
 .tab-btn.active {
-  background: linear-gradient(135deg, var(--a1), var(--a2), var(--a3));
+  background: var(--action-gradient);
   border-color: transparent;
   color: #fff;
   box-shadow: 0 4px 20px var(--a1-glow);
@@ -1285,12 +1290,13 @@ body {
 /* Skill chip grid — hidden by default */
 .skill-grid {
   display: none;
-  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 12px;
 }
 
 /* Active grid — shown when matching tab is selected */
-.skill-grid.active { display: grid; }
+.skill-grid.active { display: flex; }
 
 /* Individual skill chip */
 .skill-chip {
@@ -1298,11 +1304,13 @@ body {
   align-items: center;
   gap: 8px;
   padding: 10px 16px;
+  max-width: 100%;
+  text-align: center;
   border-radius: 9999px;
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.02em;
   backdrop-filter: blur(12px);
   transition: all 0.3s var(--e2);
   cursor: default;
@@ -1356,11 +1364,11 @@ body {
 /* Top row: category badge + GitHub link */
 .proj-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 
-/* "✅ Complete" / "🔄 In Progress" status badges */
+/* Project categories and certificate status */
 .proj-status,
 .cert-status {
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.60rem;
+  font-size: 0.65rem;
   font-weight: 700;
   padding: 4px 10px;
   border-radius: 9999px;
@@ -1372,13 +1380,6 @@ body {
   background: rgba(34,197,94,0.12);
   border: 1px solid rgba(34,197,94,0.28);
   color: #22c55e;
-}
-
-/* Yellow badge for in-progress items */
-.status-progress {
-  background: rgba(251,191,36,0.12);
-  border: 1px solid rgba(251,191,36,0.28);
-  color: #fbbf24;
 }
 
 .proj-links {
@@ -1403,7 +1404,7 @@ body {
   border: 1px solid var(--line);
   color: var(--t3);
   transition: all 0.3s var(--e1);
-  cursor: none;
+  cursor: pointer;
 }
 .proj-gh-link svg { width: 16px; height: 16px; }
 .proj-gh-link:hover {
@@ -1459,10 +1460,10 @@ body {
   flex-direction: column;
 }
 
-/* Image container — fixed 16:9 aspect ratio */
+/* Certificate preview opens the original image. */
 .cert-img-wrap {
   width: 100%;
-  aspect-ratio: 16/9;
+  aspect-ratio: 4/3;
   overflow: hidden;
   background: var(--panel);
   position: relative;
@@ -1475,7 +1476,7 @@ body {
   object-fit: contain;       /* Show full certificate without cropping */
   background: var(--panel);  /* Panel color behind transparent areas */
   transition: transform 0.4s var(--e1), filter 0.4s var(--e1);
-  filter: brightness(0.92);  /* Slightly dimmed by default */
+  filter: brightness(0.96);
 }
 
 /* Brighten + zoom on card hover */
@@ -1483,6 +1484,10 @@ body {
   transform: scale(1.04);
   filter: brightness(1.05);
 }
+
+.cert-img-wrap:focus-visible { outline-offset: -4px; }
+.coursework { max-width: 780px; margin: 44px auto 0; text-align: center; }
+.coursework .about-heading { margin-bottom: 12px; }
 
 /* Fallback when image src fails */
 .cert-img-fallback {
@@ -1516,15 +1521,15 @@ body {
 /* "Udemy · Angela Yu" */
 .cert-issuer {
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.65rem;
+  font-size: 0.73rem;
   color: var(--a2);
   font-weight: 700;
 }
 
-/* "📅 2024" */
+/* Completion date */
 .cert-date {
   font-family: 'Inter', sans-serif;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   color: var(--t3);
 }
 
@@ -1538,10 +1543,10 @@ body {
        Each card has a colored left border.
    ════════════════════════════════════════════ */
 
-/* Responsive auto-fill grid — min 240px per card */
+/* Contact methods */
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
   max-width: 900px;
   margin: 0 auto;
@@ -1552,13 +1557,13 @@ body {
   display: flex;
   align-items: center;
   gap: 16px;
-  padding: 20px 24px;
+  padding: 20px 18px;
   border-radius: 16px;
   text-decoration: none;
   color: var(--t1);
   border-left: 4px solid transparent; /* Overridden by color variants */
   transition: all 0.3s var(--e1);
-  cursor: none;
+  cursor: pointer;
 }
 
 /* Left border color variants */
@@ -1571,7 +1576,7 @@ body {
 .cc-icon { font-size: 1.8rem; flex-shrink: 0; }
 
 /* Label + value text */
-.cc-content { flex: 1; }
+.cc-content { flex: 1; min-width: 0; overflow-wrap: anywhere; }
 .cc-label {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.65rem;
@@ -1650,7 +1655,7 @@ body {
   animation: gs 5s linear infinite;
 }
 
-/* "// AI Student & Developer" */
+/* "// AI & Data Science Student" */
 .footer-sub { font-family: 'JetBrains Mono', monospace; font-size: 0.60rem; color: var(--t3); }
 
 /* Footer nav links */
@@ -1676,7 +1681,7 @@ body {
   border: 1px solid var(--line);
   color: var(--t3);
   transition: all 0.3s var(--e1);
-  cursor: none;
+  cursor: pointer;
 }
 .footer-socials a svg { width: 16px; height: 16px; }
 .footer-socials a:hover { color: var(--a2); border-color: var(--a2); transform: translateY(-2px); }
@@ -1696,59 +1701,7 @@ body {
 
 
 /* ════════════════════════════════════════════
-   22. CERTIFICATE PROGRESS PLACEHOLDER
-       Shown for the ML A-Z cert while in progress.
-       Will be replaced with actual image when done.
-   ════════════════════════════════════════════ */
-
-.cert-progress-placeholder {
-  width: 100%; height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  background: linear-gradient(135deg, rgba(139,92,246,0.08), rgba(37,99,235,0.08));
-  padding: 24px;
-}
-
-/* Robot emoji icon */
-.cpp-icon { font-size: 2.8rem; }
-
-/* "IN PROGRESS" label */
-.cpp-label {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.70rem;
-  font-weight: 700;
-  color: var(--a3);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-/* Progress bar track */
-.cpp-bar-wrap {
-  width: 80%;
-  height: 6px;
-  background: rgba(255,255,255,0.08);
-  border-radius: 9999px;
-  overflow: hidden;
-}
-
-/* Animated fill bar — width set via --prog CSS variable inline */
-.cpp-bar {
-  height: 100%;
-  width: var(--prog, 50%);
-  background: linear-gradient(90deg, var(--a1), var(--a3));
-  border-radius: 9999px;
-  background-size: 200% auto;
-  animation: gs 2s linear infinite; /* Animated shimmer on bar */
-}
-
-/* "65% Complete" text */
-.cpp-percent { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--t3); }
-
-/* ════════════════════════════════════════════
-   23. RESPONSIVE DESIGN
+   22. RESPONSIVE DESIGN
    ════════════════════════════════════════════ */
 
 /* ── Tablet & Mobile — ≤ 960px ── */
@@ -1806,10 +1759,34 @@ body {
   .hero-btns                { flex-direction: column; align-items: flex-start; }
   .btn-main, .btn-ghost     { width: 100%; justify-content: center; }
 
-  /* Stack skill tabs vertically */
-  .skill-tabs { flex-direction: column; align-items: stretch; }
-  .tab-btn    { text-align: center; }
+  /* Compact two-column category selector */
+  .skill-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tab-btn { padding: 10px 8px; font-size: 0.73rem; border-radius: 16px; }
 
   /* Drawer takes full screen width on very small devices */
   .drawer { width: 100%; }
+  .nav-inner { gap: 8px; padding: 10px 12px; }
+  .nav-brand { gap: 6px; }
+  .nav-avatar { width: 36px; height: 36px; }
+  .nav-sub { font-size: 0.58rem; letter-spacing: 0; }
+  .hero-desc { font-size: 0.95rem; }
+  .term-body { padding: 14px; font-size: clamp(0.59rem, 2.95vw, 0.74rem); }
+  .detail-row { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .detail-label { flex-basis: auto; }
+  .about-card { padding: 24px 16px; }
+  .about-badge { padding: 8px 10px; }
+  .contact-card { gap: 10px; padding: 16px 12px; }
+  .cc-icon { font-size: 1.4rem; }
+  .cc-value { font-size: 0.82rem; }
+  .proj-card, .cert-body { padding: 20px; }
+  .skill-chip { padding: 8px 12px; font-size: 0.74rem; }
+  .section-header { margin-bottom: 36px; }
+  .section-title { font-size: 1.65rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+  .marquee-wrap, .code-float, .cursor-blink, .cursor-blink2 { display: none; }
 }
