@@ -1349,8 +1349,12 @@ body {
 .proj-card[data-color="cyan"]:hover   { box-shadow: 0 24px 60px rgba(0,0,0,0.6), 0 0 28px var(--a2-glow); }
 .proj-card[data-color="violet"]:hover { box-shadow: 0 24px 60px rgba(0,0,0,0.6), 0 0 28px rgba(139,92,246,0.28); }
 
-/* Top row: status badge + GitHub link */
-.proj-header { display: flex; align-items: center; justify-content: space-between; }
+/* Highlight the lead project with the existing gradient accent. */
+.proj-featured { border-color: var(--a2); }
+.proj-featured::before { opacity: 1; }
+
+/* Top row: category badge + GitHub link */
+.proj-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 
 /* "✅ Complete" / "🔄 In Progress" status badges */
 .proj-status,
@@ -1377,11 +1381,22 @@ body {
   color: #fbbf24;
 }
 
+.proj-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font: 600 0.8rem 'Inter', sans-serif;
+}
+.proj-links a { color: var(--a2); }
+.proj-links a:hover,
+.proj-links a:focus-visible { text-decoration: underline; }
+
 /* Small GitHub icon link — top right of card */
 .proj-gh-link {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
   width: 34px; height: 34px;
   border-radius: 9px;
   background: rgba(255,255,255,0.05);

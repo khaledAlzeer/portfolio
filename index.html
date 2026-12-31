@@ -572,7 +572,7 @@
 
   <!-- ═══════════════════════════════════════════
        PROJECTS SECTION
-       3-column grid of 8 project cards.
+       3-column grid of 6 project cards.
        Each card has data-color="blue|cyan|violet"
        which controls the hover glow color (JS + CSS).
   ═══════════════════════════════════════════ -->
@@ -587,180 +587,140 @@
 
       <div class="projects-grid">
 
-        <!-- ── Project 1: ML Classification ── -->
+        <div class="proj-card proj-featured glass-card reveal" data-color="cyan">
+          <div class="proj-header">
+            <div class="proj-status tag-cyan">AI Agents / RAG / Full-Stack AI</div>
+            <a href="https://github.com/khaledAlzeer/Register-Guard"
+               target="_blank" rel="noopener noreferrer"
+               class="proj-gh-link" title="View on GitHub" aria-label="View RegisterGuard on GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </a>
+          </div>
+          <h3 class="proj-title">RegisterGuard &mdash; AI-Powered Academic Advisor</h3>
+          <p class="proj-desc">Our team built a bilingual academic advisor that checks prerequisites and applies deterministic eligibility rules across 61 courses. I reconciled course records and sources for the RAG knowledge base and validated evidence for conversational guidance. The static demo shows saved results. The full AI Advisor requires authorization.</p>
+          <div class="proj-links">
+            <a href="https://khaledalzeer.github.io/Register-Guard/" target="_blank" rel="noopener noreferrer">Static demo &rarr;</a>
+            <a href="https://github.com/loplop05/Register-Guard" target="_blank" rel="noopener noreferrer">Team repository &rarr;</a>
+          </div>
+          <div class="proj-tags">
+            <span class="tag tag-blue">Python</span>
+            <span class="tag tag-cyan">FastAPI</span>
+            <span class="tag tag-violet">LangGraph</span>
+            <span class="tag tag-violet">LangChain</span>
+            <span class="tag tag-cyan">RAG</span>
+            <span class="tag tag-cyan">React</span>
+            <span class="tag tag-muted">TypeScript</span>
+            <span class="tag tag-muted">pytest</span>
+          </div>
+        </div>
+
+        <div class="proj-card glass-card reveal reveal-d1" data-color="cyan">
+          <div class="proj-header">
+            <div class="proj-status tag-muted">LLM Engineering / RAG</div>
+            <a href="https://github.com/khaledAlzeer/Insurellm-RAG"
+               target="_blank" rel="noopener noreferrer"
+               class="proj-gh-link" title="View on GitHub" aria-label="View Insurellm-RAG on GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </a>
+          </div>
+          <h3 class="proj-title">Insurellm-RAG &mdash; Conversational Knowledge Assistant</h3>
+          <p class="proj-desc">A local Llama 3.2 assistant combines semantic embeddings and BM25 search, then reranks the results. It uses conversation history to interpret follow-up questions and validates citations to ground answers in retrieved sources.</p>
+          <div class="proj-tags">
+            <span class="tag tag-blue">Python</span>
+            <span class="tag tag-cyan">Ollama</span>
+            <span class="tag tag-violet">Llama 3.2</span>
+            <span class="tag tag-violet">ChromaDB</span>
+            <span class="tag tag-cyan">Sentence Transformers</span>
+            <span class="tag tag-cyan">BM25</span>
+            <span class="tag tag-muted">Gradio</span>
+            <span class="tag tag-muted">pytest</span>
+          </div>
+        </div>
+
+        <div class="proj-card glass-card reveal reveal-d2" data-color="violet">
+          <div class="proj-header">
+            <div class="proj-status tag-muted">AI Agents / LLM Tool Calling</div>
+            <a href="https://github.com/khaledAlzeer/airline_ai_assistant"
+               target="_blank" rel="noopener noreferrer"
+               class="proj-gh-link" title="View on GitHub" aria-label="View FlightAI on GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </a>
+          </div>
+          <h3 class="proj-title">FlightAI &mdash; Tool-Calling Airline AI Assistant</h3>
+          <p class="proj-desc">FlightAI runs Llama 3.2 locally and chains function calls to look up or update ticket prices in SQLite during a conversation. The multimodal extension adds spoken replies and destination images.</p>
+          <div class="proj-links">
+            <a href="https://github.com/khaledAlzeer/multimodal-airline-ai-assistant" target="_blank" rel="noopener noreferrer">Multimodal extension &rarr;</a>
+          </div>
+          <div class="proj-tags">
+            <span class="tag tag-blue">Python</span>
+            <span class="tag tag-cyan">Ollama</span>
+            <span class="tag tag-violet">Llama 3.2</span>
+            <span class="tag tag-violet">SQLite</span>
+            <span class="tag tag-muted">Gradio</span>
+            <span class="tag tag-muted">OpenAI-compatible API</span>
+          </div>
+        </div>
+
         <div class="proj-card glass-card reveal" data-color="blue">
           <div class="proj-header">
-            <div class="proj-status status-complete">✅ Complete</div>
+            <div class="proj-status tag-muted">Generative AI / Speech Processing</div>
+            <a href="https://github.com/khaledAlzeer/ai-meeting-minutes-generator"
+               target="_blank" rel="noopener noreferrer"
+               class="proj-gh-link" title="View on GitHub" aria-label="View AI Meeting Minutes Generator on GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </a>
+          </div>
+          <h3 class="proj-title">AI Meeting Minutes Generator</h3>
+          <p class="proj-desc">Whisper transcribes meeting audio and video. Llama 3.2 turns the transcript into structured minutes with summaries, decisions and action items. The app supports GPU-aware inference, 4-bit quantization and deployment on Modal.</p>
+          <div class="proj-tags">
+            <span class="tag tag-blue">Python</span>
+            <span class="tag tag-violet">Whisper</span>
+            <span class="tag tag-violet">Llama 3.2</span>
+            <span class="tag tag-muted">Gradio</span>
+            <span class="tag tag-cyan">Modal</span>
+            <span class="tag tag-muted">FFmpeg</span>
+            <span class="tag tag-muted">pytest</span>
+          </div>
+        </div>
+
+        <div class="proj-card glass-card reveal reveal-d1" data-color="cyan">
+          <div class="proj-header">
+            <div class="proj-status tag-muted">Machine Learning</div>
             <a href="https://github.com/khaledAlzeer/machine-learning-classification-model-selection"
                target="_blank" rel="noopener noreferrer"
-               class="proj-gh-link" title="View on GitHub">
+               class="proj-gh-link" title="View on GitHub" aria-label="View Machine Learning Classification Model Selection on GitHub">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
             </a>
           </div>
-          <h3 class="proj-title">ML Classification Model Selection</h3>
-          <p class="proj-desc">Mastering 7 classification algorithms on Breast Cancer Wisconsin Dataset with performance comparison and confusion matrices.</p>
+          <h3 class="proj-title">Machine Learning Classification Model Selection</h3>
+          <p class="proj-desc">I trained and compared seven classifiers on the Wisconsin Breast Cancer dataset using test accuracy and confusion matrices. The Decision Tree achieved the highest test accuracy at 95.91%.</p>
           <div class="proj-tags">
             <span class="tag tag-blue">Python</span>
-            <span class="tag tag-cyan">Scikit-Learn</span>
+            <span class="tag tag-cyan">Scikit-learn</span>
             <span class="tag tag-cyan">Pandas</span>
-            <span class="tag tag-cyan">Matplotlib</span>
+            <span class="tag tag-muted">NumPy</span>
+            <span class="tag tag-violet">Matplotlib</span>
           </div>
         </div>
 
-        <!-- ── Project 2: ML Regression ── -->
-        <div class="proj-card glass-card reveal reveal-d1" data-color="cyan">
-          <div class="proj-header">
-            <div class="proj-status status-complete">✅ Complete</div>
-            <a href="https://github.com/khaledAlzeer/machine-learning-regression-model-selection-power-plant"
-               target="_blank" rel="noopener noreferrer"
-               class="proj-gh-link" title="View on GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-            </a>
-          </div>
-          <h3 class="proj-title">ML Regression Model Selection</h3>
-          <p class="proj-desc">Comparative analysis of 5 regression models on real-world power plant dataset with comprehensive performance metrics.</p>
-          <div class="proj-tags">
-            <span class="tag tag-blue">Python</span>
-            <span class="tag tag-cyan">Scikit-Learn</span>
-            <span class="tag tag-cyan">NumPy</span>
-            <span class="tag tag-violet">Plotly</span>
-          </div>
-        </div>
-
-        <!-- ── Project 3: Logistic Regression ── -->
         <div class="proj-card glass-card reveal reveal-d2" data-color="violet">
           <div class="proj-header">
-            <div class="proj-status status-complete">✅ Complete</div>
-            <a href="https://github.com/khaledAlzeer/logistic-regression-breast-cancer"
+            <div class="proj-status tag-muted">Deep Learning / Computer Vision</div>
+            <a href="https://github.com/khaledAlzeer/Cat-Dog-CNN-Image-Classification"
                target="_blank" rel="noopener noreferrer"
-               class="proj-gh-link" title="View on GitHub">
+               class="proj-gh-link" title="View on GitHub" aria-label="View Cat vs Dog CNN Image Classification on GitHub">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
             </a>
           </div>
-          <h3 class="proj-title">Breast Cancer — Logistic Regression</h3>
-          <p class="proj-desc">Complete classification project with k-Fold cross-validation and detailed evaluation metrics for medical data analysis.</p>
+          <h3 class="proj-title">Cat vs Dog &mdash; CNN Image Classification</h3>
+          <p class="proj-desc">I trained a convolutional neural network on 8,000 cat and dog images after resizing, normalizing and augmenting the training data. I evaluated it on 2,000 test images and implemented single-image prediction.</p>
           <div class="proj-tags">
             <span class="tag tag-blue">Python</span>
-            <span class="tag tag-cyan">Scikit-Learn</span>
-            <span class="tag tag-violet">Seaborn</span>
-          </div>
-        </div>
-
-        <!-- ── Project 4: BookTracker ── -->
-        <div class="proj-card glass-card reveal" data-color="blue">
-          <div class="proj-header">
-            <div class="proj-status status-complete">✅ Complete</div>
-            <a href="https://github.com/khaledAlzeer/BookTracker"
-               target="_blank" rel="noopener noreferrer"
-               class="proj-gh-link" title="View on GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-            </a>
-          </div>
-          <h3 class="proj-title">BookTracker</h3>
-          <p class="proj-desc">Full-stack Node.js app for tracking books with automatic cover fetching via Open Library API and PostgreSQL storage.</p>
-          <div class="proj-tags">
-            <span class="tag tag-blue">Node.js</span>
-            <span class="tag tag-violet">PostgreSQL</span>
-            <span class="tag tag-cyan">Express</span>
-            <span class="tag tag-muted">EJS</span>
-          </div>
-        </div>
-
-        <!-- ── Project 5: SHK Devs Website ── -->
-        <div class="proj-card glass-card reveal reveal-d1" data-color="cyan">
-          <div class="proj-header">
-            <div class="proj-status status-complete">✅ Complete</div>
-            <a href="https://github.com/khaledAlzeer/SHK-Devs-Smart-Digital-Solutions-Design-v2-"
-               target="_blank" rel="noopener noreferrer"
-               class="proj-gh-link" title="View on GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-            </a>
-          </div>
-          <h3 class="proj-title">SHK Devs Website v2</h3>
-          <p class="proj-desc">Redesigned agency website with animated orbital hero, Font Awesome icons, and immersive full-screen sections.</p>
-          <div class="proj-tags">
-            <span class="tag tag-blue">HTML</span>
-            <span class="tag tag-cyan">CSS</span>
-            <span class="tag tag-muted">JavaScript</span>
-          </div>
-        </div>
-
-        <!-- ── Project 6: Blog API ── -->
-        <div class="proj-card glass-card reveal reveal-d2" data-color="violet">
-          <div class="proj-header">
-            <div class="proj-status status-complete">✅ Complete</div>
-            <a href="https://github.com/khaledAlzeer/nodejs-complete-blog-api"
-               target="_blank" rel="noopener noreferrer"
-               class="proj-gh-link" title="View on GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-            </a>
-          </div>
-          <h3 class="proj-title">Node.js Blog API</h3>
-          <p class="proj-desc">Complete Notes/Blog API with Express.js, Axios, EJS — separate API server and frontend server architecture.</p>
-          <div class="proj-tags">
-            <span class="tag tag-blue">Node.js</span>
-            <span class="tag tag-cyan">Express</span>
-            <span class="tag tag-cyan">Axios</span>
-            <span class="tag tag-muted">EJS</span>
-          </div>
-        </div>
-
-        <!-- ── Project 7: React Keeper Notes ── -->
-        <div class="proj-card glass-card reveal" data-color="blue">
-          <div class="proj-header">
-            <div class="proj-status status-complete">✅ Complete</div>
-            <a href="https://github.com/khaledAlzeer/react-keeper-notes"
-               target="_blank" rel="noopener noreferrer"
-               class="proj-gh-link" title="View on GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-            </a>
-          </div>
-          <h3 class="proj-title">React Keeper Notes</h3>
-          <p class="proj-desc">Modern React notes app using Material UI for dynamic note management with a clean, responsive interface.</p>
-          <div class="proj-tags">
-            <span class="tag tag-cyan">React</span>
-            <span class="tag tag-violet">Material UI</span>
-            <span class="tag tag-blue">JavaScript</span>
-          </div>
-        </div>
-
-        <!-- ── Project 8: Family Travel Tracker ── -->
-        <div class="proj-card glass-card reveal reveal-d1" data-color="cyan">
-          <div class="proj-header">
-            <div class="proj-status status-complete">✅ Complete</div>
-            <a href="https://github.com/khaledAlzeer/FamilyTravelTracker"
-               target="_blank" rel="noopener noreferrer"
-               class="proj-gh-link" title="View on GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-            </a>
-          </div>
-          <h3 class="proj-title">Family Travel Tracker</h3>
-          <p class="proj-desc">Track and visualize countries visited by family members with an interactive map interface and per-user profiles.</p>
-          <div class="proj-tags">
-            <span class="tag tag-blue">Node.js</span>
-            <span class="tag tag-violet">PostgreSQL</span>
-            <span class="tag tag-muted">EJS</span>
-          </div>
-        </div>
-
-        <!-- ── Project 9: Khaled Blog ── -->
-        <div class="proj-card glass-card reveal reveal-d2" data-color="violet">
-          <div class="proj-header">
-            <div class="proj-status status-complete">✅ Complete</div>
-            <a href="https://github.com/khaledAlzeer/BlogWithUsers"
-               target="_blank" rel="noopener noreferrer"
-               class="proj-gh-link" title="View on GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-            </a>
-          </div>
-          <h3 class="proj-title">Khaled Blog</h3>
-          <p class="proj-desc">Flask blogging platform with role-based access — admin can create, edit and delete posts, users can register and comment with Gravatar avatars.</p>
-          <div class="proj-tags">
-            <span class="tag tag-blue">Python</span>
-            <span class="tag tag-cyan">Flask</span>
-            <span class="tag tag-cyan">SQLAlchemy</span>
-            <span class="tag tag-violet">Flask-Login</span>
-            <span class="tag tag-muted">Bootstrap 5</span>
+            <span class="tag tag-violet">TensorFlow</span>
+            <span class="tag tag-cyan">Keras</span>
+            <span class="tag tag-muted">NumPy</span>
+            <span class="tag tag-cyan">Scikit-learn</span>
+            <span class="tag tag-violet">Matplotlib</span>
           </div>
         </div>
 
